@@ -10,7 +10,7 @@ Each game is stored as an individual HTML file.
 
 ## Collection
 
-- **3,289 games**
+- **3,288 games**
 - Single-file HTML format
 - Organized in `All Games/`
 
