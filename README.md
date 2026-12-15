@@ -1,6 +1,6 @@
 # Best Curation of Single-File HTML Games
 
-A curated collection of **3,289 single-file HTML games**, organized in one place for easy access and preservation.
+A curated collection of **3,288 single-file HTML games**, organized in one place for easy access and preservation.
 
 ## About
 
